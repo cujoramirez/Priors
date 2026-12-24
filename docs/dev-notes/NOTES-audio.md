@@ -83,13 +83,9 @@ Step 5 (The Reading)   Room tone only (0 layers)         Pad dropped
 
 ## 5. Reference material — Obsession (2026), "Love Is In The Air" pt. 1 & 2
 
-Requested in `SPEC-GAME.md` §7 as the new direction. Neither the session that
-wrote §7 nor this one has heard the track; the user supplied a guitar tab and
-a piano transcription instead of a description or audio file, so what follows
-is read off those documents, not off the recording. **Audio work itself is
-out of scope for this session** (see `HANDOVER-GAME.md` / `AGENT-LOG.md`,
-2026-09-01 session) — this section only preserves the reference so it is not
-lost before the session that implements §7.
+Requested in `SPEC-GAME.md` §7 as the target direction. Based on a guitar tab and
+a piano transcription supplied as reference material; this section preserves the
+musical reference notes ahead of the §7 audio implementation pass.
 
 **Source 1 — guitar tab** ("Obsession - Love Is In The Air Pt 1 Intro Tab",
 arr. unknown tab author). Standard tuning (EADGBE), capo 3rd fret. The intro

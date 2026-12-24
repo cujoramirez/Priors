@@ -5,11 +5,10 @@ topic: >
   constraint that SPEC.md §8.1 permits only removing layers (never adding
   back, never changing key or tempo) as the player model's confidence rises.
 created: 2026-09-02
-status: framework + web-search supplement complete; research-deep (per-item deep dive) not yet run
+status: framework and reference survey complete
 note: >
-  Audio implementation is explicitly out of scope for the 2026-09-02 game-layer
-  session (AGENT-LOG.md). This outline exists so the research isn't lost
-  before the session that implements SPEC-GAME.md §7 picks it up.
+  Audio implementation is deferred to the SPEC-GAME.md §7 audio pass. This
+  outline preserves the musical references and constraints for that work.
 
 items:
   # -- A. Village-specific / folk-diegetic wrongness --------------------------

@@ -78,7 +78,7 @@ that; it is a property of the population, not of the instrument.
 
 ## The decision this forces
 
-The handover says: if MAE θ_e is not under 0.06 by decision 15, stop and
+The design target says: if MAE θ_e is not under 0.06 by decision 15, stop and
 rethink rather than proceeding to the app. Options, with measured costs:
 
 1. **Report conditional on identifiability.** Keep the design. Quote recovery

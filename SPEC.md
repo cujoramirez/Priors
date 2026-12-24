@@ -571,8 +571,8 @@ Recorded corrections and retirements:
 
 ### v1.3 — the mask may become a game
 
-Owner amendment, 2026-09-03, decided in one pass rather than allowed to erode
-one convenient edit at a time. Its governing rule is the owner's own:
+Design amendment, 2026-09-03, decided in one pass rather than allowed to erode
+one convenient edit at a time. Governing rule:
 
 > *"Make the story, narration, quest and tasks clearer end to end with the
 > psychological framework probings, so no matter the walkthrough or story we
@@ -585,7 +585,7 @@ moved.
 
 | Clause | Read, through v1.2 | Now | Why |
 |---|---|---|---|
-| §1 | *"A cheerful top-down pixel game… Not: … a horror game with a data gimmick"* | Tone is the designer's; the sunless framing and dread are deliberate | Formalises the owner ruling of 2026-09-02, which had been living in a plan document while the contract still said the opposite. A contradiction sitting in the contract is how drift starts. |
+| §1 | *"A cheerful top-down pixel game… Not: … a horror game with a data gimmick"* | Tone is the designer's; the sunless framing and dread are deliberate | Formalises the 2026-09-02 tone decision so the contract stays consistent with the shipped visual direction. |
 | §2.4 | *"no optimal path"* (unqualified) | No optimal path **through the thirty measured decisions**; the delivery round may have a best order | The clause exists so no branch of a template is the right answer. It was never meant to forbid a sensible route between cottages, and read literally it forbade making the task legible at all. |
 | §8 | *"HUD: lantern count only"*, and no objective markers | §8.4: markers, compass, minimap, quest framing and narration permitted; decision locations may never be marked | Bug A — delivery was silent proximity with no affordance, no approach feedback and no way to learn where to refill, so the task was invisible and the player could not tell the game from a rendering fault. Diegetic wayfinding is preferred; the ban is not the mechanism that protects the instrument, §2.9 is. |
 | §8.1 | *"Never change key or tempo. Only remove layers. Never add anything back."* | Lifted. The decay table stays a readout of posterior confidence; above it the score is free, subject to two limits | The clause was protecting against feedback, and was doing it by banning music. The narrower rules — nothing contingent on a decision's outcome, ambience on its own bus — protect the same thing without costing the score its range. |
@@ -609,7 +609,7 @@ contract. Two proposals in the draft did **not** survive as written:
 | Draft proposal | What shipped instead | Why |
 |---|---|---|
 | Band count "goes up" if perceived-price noise costs too much recovery | Band count stays at 7; the design requirement is visual distinctness between bands | `experiments/perceived_price.py`: 7, 9, 12 and 15 bands cost within 0.002 MAE of each other at fixed noise. Cost is set by how legible a band's visual intensity is, not by how many bands exist. |
-| Procedural silhouette-sprite generator (draft §6.2) | Not attempted this pass; deferred with the rest of art/villagers/audio | Kenney-derived characters already satisfy the no-faces rule (§8) at no cost; the generator was flagged in the draft itself as a timeboxed bet, not a decision, and this session's scope is §8.2/§8.3 only. |
+| Procedural silhouette-sprite generator (draft §6.2) | Not attempted this pass; deferred with the rest of art/villagers/audio | Kenney-derived characters already satisfy the no-faces rule (§8) at no cost; the generator was flagged in the draft itself as a timeboxed bet, not a decision, keeping initial scope on §8.2/§8.3. |
 
 Villagers (draft §5), art/animation/lighting (draft §6) and audio (draft §7)
 remain in `SPEC-GAME.md` as an unratified, still-draft backlog for a later
